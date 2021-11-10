@@ -1,0 +1,1 @@
+![infografía vacunación](https://estaticos.efe.com/efecom/recursos2/imagen.aspx?-P-2fL4Jfo8HOMh8Gxz81PG8a6Yd9jrxgn-P-2byQ4TncnkXVSTX-P-2bAoG0sxzXPZPAk5l-P-2fU5UE1mpB-P-2bWcDne-P-2bViCB24i71Q-P-3d-P-3d)Welcome to the uc3m-periodismo-datos wiki!
